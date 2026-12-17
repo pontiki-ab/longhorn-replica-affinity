@@ -9,7 +9,7 @@ import (
 
 	"go.uber.org/zap/zapcore"
 
-	"github.com/yama6a/gokit/v2/flagenv"
+	"github.com/yama6a/gokit/v3/flagenv"
 )
 
 // Certificate sources for the webhook listener.
