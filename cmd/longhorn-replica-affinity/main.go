@@ -17,8 +17,8 @@ import (
 	"k8s.io/client-go/kubernetes"
 	"k8s.io/client-go/rest"
 
-	"github.com/yama6a/gokit/v2/jobmetrics"
-	"github.com/yama6a/gokit/v2/promreg"
+	"github.com/yama6a/gokit/v3/jobmetrics"
+	"github.com/yama6a/gokit/v3/promreg"
 
 	"github.com/yama6a/longhorn-replica-affinity/internal/certs"
 	"github.com/yama6a/longhorn-replica-affinity/internal/config"

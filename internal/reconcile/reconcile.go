@@ -17,7 +17,7 @@ import (
 	"k8s.io/client-go/dynamic"
 	"k8s.io/client-go/kubernetes"
 
-	"github.com/yama6a/gokit/v2/jobmetrics"
+	"github.com/yama6a/gokit/v3/jobmetrics"
 
 	"github.com/yama6a/longhorn-replica-affinity/internal/config"
 	"github.com/yama6a/longhorn-replica-affinity/internal/index"
