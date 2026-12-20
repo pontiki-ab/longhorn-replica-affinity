@@ -1,8 +1,8 @@
 GO_LINT_CONFIG     ?= .build/golangci.yaml
-CANONICAL_LINT_URL := https://raw.githubusercontent.com/yama6a/gha/v2/.golangci.yaml
-GOVULNCHECK_URL    := https://raw.githubusercontent.com/yama6a/gha/v2/scripts/govulncheck.sh
+CANONICAL_LINT_URL := https://raw.githubusercontent.com/pontiki-ab/gha/v2/.golangci.yaml
+GOVULNCHECK_URL    := https://raw.githubusercontent.com/pontiki-ab/gha/v2/scripts/govulncheck.sh
 VERSION            ?= dev
-IMAGE              ?= ghcr.io/yama6a/longhorn-replica-affinity
+IMAGE              ?= ghcr.io/pontiki-ab/longhorn-replica-affinity
 
 .PHONY: help lint-config generate fmt fmt-check lint vet test cover vuln tidy tidy-check \
 	generate-check mod build chart image ci

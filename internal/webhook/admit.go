@@ -8,7 +8,7 @@ import (
 	admissionv1 "k8s.io/api/admission/v1"
 	corev1 "k8s.io/api/core/v1"
 
-	"github.com/yama6a/longhorn-replica-affinity/internal/index"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/index"
 )
 
 // Decision records what a single admission produced, for logging and metrics.

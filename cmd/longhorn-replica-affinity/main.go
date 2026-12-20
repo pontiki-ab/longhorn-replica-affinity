@@ -17,15 +17,15 @@ import (
 	"k8s.io/client-go/kubernetes"
 	"k8s.io/client-go/rest"
 
-	"github.com/yama6a/gokit/v3/jobmetrics"
-	"github.com/yama6a/gokit/v3/promreg"
+	"github.com/pontiki-ab/gokit/v3/jobmetrics"
+	"github.com/pontiki-ab/gokit/v3/promreg"
 
-	"github.com/yama6a/longhorn-replica-affinity/internal/certs"
-	"github.com/yama6a/longhorn-replica-affinity/internal/config"
-	"github.com/yama6a/longhorn-replica-affinity/internal/index"
-	"github.com/yama6a/longhorn-replica-affinity/internal/metrics"
-	"github.com/yama6a/longhorn-replica-affinity/internal/reconcile"
-	"github.com/yama6a/longhorn-replica-affinity/internal/webhook"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/certs"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/config"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/index"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/metrics"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/reconcile"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/webhook"
 )
 
 // version is stamped at build time with -ldflags.

@@ -14,7 +14,7 @@ import (
 	"go.uber.org/zap"
 	admissionv1 "k8s.io/api/admission/v1"
 
-	"github.com/yama6a/longhorn-replica-affinity/internal/metrics"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/metrics"
 )
 
 const maxBody = 3 << 20

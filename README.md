@@ -98,7 +98,7 @@ architecture. A labelled pod still off its data means the preference lost to som
 
 ```bash
 helm install longhorn-replica-affinity \
-  oci://ghcr.io/yama6a/charts/longhorn-replica-affinity \
+  oci://ghcr.io/pontiki-ab/charts/longhorn-replica-affinity \
   --namespace longhorn-replica-affinity --create-namespace
 ```
 
@@ -174,15 +174,15 @@ tls:
 
 ## A real deployment
 
-[yama6a/offgrid#50](https://github.com/yama6a/offgrid/pull/50) runs this on a 4-node Talos cluster:
+[pontiki-ab/offgrid#50](https://github.com/pontiki-ab/offgrid/pull/50) runs this on a 4-node Talos cluster:
 
-- the [Argo CD Application](https://github.com/yama6a/offgrid/blob/main/argo_apps/platform/apps/templates/03_longhorn_replica_affinity.yaml),
+- the [Argo CD Application](https://github.com/pontiki-ab/offgrid/blob/main/argo_apps/platform/apps/templates/03_longhorn_replica_affinity.yaml),
   with the `ignoreDifferences` that self-signed mode needs
-- a [wrapper chart](https://github.com/yama6a/offgrid/tree/main/argo_apps/platform/charts/03_longhorn_replica_affinity)
+- a [wrapper chart](https://github.com/pontiki-ab/offgrid/tree/main/argo_apps/platform/charts/03_longhorn_replica_affinity)
   that adds only a `CiliumNetworkPolicy`
 - the opt-in label reaching pods through CNPG `inheritedMetadata`, a RabbitMQ `override.statefulSet`, and
   VictoriaMetrics `podMetadata`
-- [docs/15_replica_affinity.md](https://github.com/yama6a/offgrid/blob/main/docs/15_replica_affinity.md) for the
+- [docs/15_replica_affinity.md](https://github.com/pontiki-ab/offgrid/blob/main/docs/15_replica_affinity.md) for the
   reasons
 
 There, 15 of 31 attached volumes had a replica on their pod's node before, and 30 of 31 after. The one that never

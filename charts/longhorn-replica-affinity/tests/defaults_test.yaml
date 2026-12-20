@@ -24,7 +24,7 @@ tests:
           value: [webhook]
       - equal:
           path: spec.template.spec.containers[0].image
-          value: ghcr.io/yama6a/longhorn-replica-affinity:0.0.0
+          value: ghcr.io/pontiki-ab/longhorn-replica-affinity:0.0.0
 
   - it: renders the reconciler deployment
     template: templates/deployment-reconciler.yaml
