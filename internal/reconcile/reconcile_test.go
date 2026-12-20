@@ -19,9 +19,9 @@ import (
 
 	corev1 "k8s.io/api/core/v1"
 
-	"github.com/yama6a/longhorn-replica-affinity/internal/config"
-	"github.com/yama6a/longhorn-replica-affinity/internal/index"
-	"github.com/yama6a/longhorn-replica-affinity/internal/metrics"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/config"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/index"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/metrics"
 )
 
 const ns = "longhorn-system"

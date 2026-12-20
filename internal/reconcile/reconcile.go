@@ -17,11 +17,11 @@ import (
 	"k8s.io/client-go/dynamic"
 	"k8s.io/client-go/kubernetes"
 
-	"github.com/yama6a/gokit/v3/jobmetrics"
+	"github.com/pontiki-ab/gokit/v3/jobmetrics"
 
-	"github.com/yama6a/longhorn-replica-affinity/internal/config"
-	"github.com/yama6a/longhorn-replica-affinity/internal/index"
-	"github.com/yama6a/longhorn-replica-affinity/internal/metrics"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/config"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/index"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/metrics"
 )
 
 // bestEffort is the only dataLocality that makes Longhorn rebuild a replica onto the

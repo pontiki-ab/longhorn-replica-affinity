@@ -9,7 +9,7 @@ import (
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/runtime"
 
-	"github.com/yama6a/longhorn-replica-affinity/internal/index"
+	"github.com/pontiki-ab/longhorn-replica-affinity/internal/index"
 )
 
 type fakeLookup struct {
