@@ -3,7 +3,7 @@ module github.com/pontiki-ab/longhorn-replica-affinity
 go 1.27.5
 
 require (
-	github.com/pontiki-ab/gokit/v3 v3.2.1
+	github.com/pontiki-ab/gokit/v3 v3.2.3
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/client_model v0.6.3
 	go.uber.org/zap v1.28.0
