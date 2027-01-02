@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   version:
-    uses: pontiki-ab/gha/.github/workflows/semver-release.yaml@1aeee0bb3091da152a7b1701dbeb58cd8b553ced # v2.13.0
+    uses: pontiki-ab/gha/.github/workflows/semver-release.yaml@796ae71759c4cd39e401cc9196281d7cf487d06e # v2.16.0
     with:
       tag-prefix: v
       create-release: false
@@ -27,7 +27,7 @@ jobs:
   image:
     needs: version
     if: needs.version.outputs.tag != ''
-    uses: pontiki-ab/gha/.github/workflows/docker-build-release.yaml@1aeee0bb3091da152a7b1701dbeb58cd8b553ced # v2.13.0
+    uses: pontiki-ab/gha/.github/workflows/docker-build-release.yaml@796ae71759c4cd39e401cc9196281d7cf487d06e # v2.16.0
     with:
       dockerfile: .build/Dockerfile
       version: ${{ needs.version.outputs.tag }}
@@ -45,11 +45,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: pontiki-ab/gha/.github/actions/helm-chart-release@1aeee0bb3091da152a7b1701dbeb58cd8b553ced # v2.13.0
+      - uses: pontiki-ab/gha/.github/actions/helm-chart-release@796ae71759c4cd39e401cc9196281d7cf487d06e # v2.16.0
         with:
           chart: charts/longhorn-replica-affinity
           version: ${{ needs.version.outputs.tag }}
-      - uses: pontiki-ab/gha/.github/actions/gh-release@1aeee0bb3091da152a7b1701dbeb58cd8b553ced # v2.13.0
+      - uses: pontiki-ab/gha/.github/actions/gh-release@796ae71759c4cd39e401cc9196281d7cf487d06e # v2.16.0
         with:
           tag: ${{ needs.version.outputs.tag }}
           target: ${{ github.sha }}
