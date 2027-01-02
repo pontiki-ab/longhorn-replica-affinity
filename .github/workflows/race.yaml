@@ -16,6 +16,6 @@ permissions:
 
 jobs:
   go:
-    uses: pontiki-ab/gha/.github/workflows/go-ci.yaml@1aeee0bb3091da152a7b1701dbeb58cd8b553ced # v2.13.0
+    uses: pontiki-ab/gha/.github/workflows/go-ci.yaml@796ae71759c4cd39e401cc9196281d7cf487d06e # v2.16.0
     with:
       mode: race
